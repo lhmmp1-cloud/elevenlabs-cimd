@@ -1,4 +1,5 @@
 {
+  "client_id": "https://cdn.jsdelivr.net/gh/lhmmp1-cloud/elevenlabs-cimd@main/client.json",
   "client_name": "Vibe (Mistral)",
   "redirect_uris": ["https://callback.mistral.ai/v1/integrations_auth/oauth2_callback"],
   "grant_types": ["authorization_code", "refresh_token"],
